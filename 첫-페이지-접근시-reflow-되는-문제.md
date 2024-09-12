@@ -8,9 +8,9 @@
 ![image](https://github.com/user-attachments/assets/3b0a5bd5-eb3e-4cb9-b332-ae555421cfe9)
 
 ## 문제
-- 동적 페이지는 hydration 과정으로 reflow가 생길수 밖에 없다
-- js를 다운로드 하여 상호작용 하는 페이지를 가질경우는 reflow가 생길수 밖에 없다.
-- 콘텐츠 변화가 없을경우는 최고!!
+- hydration 과정중 DOM요소가 변경되어 reflow가 생기는 상황
+- 상품에 대한 평균 별점부분이 영역 만큼 채워지며 보여줘서 hydration과정 중 reflow가 발생할수 밖에 없다.
+
 
 ## 해결 방안
 1. 서버에서 빈화면을 제공하여 한번 repaint 하는것 처럼 동작하게 한다.
