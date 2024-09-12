@@ -8,7 +8,9 @@
 ![image](https://github.com/user-attachments/assets/3b0a5bd5-eb3e-4cb9-b332-ae555421cfe9)
 
 ## 문제
-hydration 과정으로 repaint는 생길수 밖에 없다
+- 동적 페이지는 hydration 과정으로 reflow가 생길수 밖에 없다
+- js를 다운로드 하여 상호작용 하는 페이지를 가질경우는 reflow가 생길수 밖에 없다.
+- 콘텐츠 변화가 없을경우는 최고!!
 
 ## 해결 방안
 1. 서버에서 빈화면을 제공하여 한번 repaint 하는것 처럼 동작하게 한다.
