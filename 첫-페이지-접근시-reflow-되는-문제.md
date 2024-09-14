@@ -28,3 +28,7 @@
 `/item/:id`는 2번 방식 으로
 
 추후 더 공부를해서 적용해보도록 하겠다.
+
+## 문제 해결
+Nuxt버전 3.0rc -> 3.13 버전으로 업그레이드 하면서 package-lock.json 파일이 변경되었길래 모듈의존도 같이 변경된 걸로 생각했는데.
+node_modules와 package-lock.json 을 삭제하고 다시 설치하니깐 reflow되는 문제가 해결됨
